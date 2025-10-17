@@ -3,9 +3,11 @@
 
 <head>
     <title>Portafolio Profesional - José Antonio Navarro Galván</title>
+    <link rel="stylesheet" href="css/main.css"> <!-- Esta etiqueta enlaza el archivo CSS -->
 </head>
 
 <body>
+
     <!-- TODO LO QUE SE COLOQUE AQUÍ LO VERÁ EL USUARIO -->
     <header>
         <h1>Portafolio Profesional</h1>
@@ -13,25 +15,98 @@
     </header>
     <!--Menú de navegación-->
     <nav>
-        <a href="#">Inicio</a>
-        <a href="#">Sobre mí</a>
-        <a href="#">Mi experiencia</a>
-        <a href="#">Contactame</a>
+        <a href="#bienvenida">Sobre mí</a>
+        <a href="#proyectos">Proyectos Tecnológicos</a>
+        <a href="#competencias">Competencias Profesionales</a>
+        <a href="#contacto">Contáctame</a>
     </nav>
     <!--Contenido principal-->
     <main>
-        <section>
+        <section id="bienvenida">
             <h2>Bienvenidos a mi portafolio profesional</h2>
-            <p>Lorem Ipsum es simplemente el texto de relleno de las imprentas y archivos de texto. Lorem Ipsum ha sido
-                el texto de relleno estándar de las industrias desde el año 1500, cuando un impresor (N. del T. persona
-                que se dedica a la imprenta) desconocido usó una galería de textos y los mezcló de tal manera que logró
-                hacer un libro de textos especimen. No sólo sobrevivió 500 años, sino que tambien ingresó como texto de
-                relleno en documentos electrónicos, quedando esencialmente igual al original. Fue popularizado en los
-                60s con la creación de las hojas "Letraset", las cuales contenian pasajes de Lorem Ipsum, y más
-                recientemente con software de autoedición, como por ejemplo Aldus PageMaker, el cual incluye versiones
-                de Lorem Ipsum.</p>
-            <img alt="Foto de Perfil"
-                src="https://images.pexels.com/photos/47730/the-ball-stadion-football-the-pitch-47730.jpeg" width="300" />
+            <p>Mi nombre es <mark>José Antonio Navarro Galván</mark> soy especialista en <strong>Tecnologías de la
+                    Información</strong> con una formación técnica y experiencia en el desarrollo de soluciones
+                digitales. Me apasiona transformar ideas en sistemas funcionales que mejoren procesos y generen valor. A
+                lo largo de mi trayectoria he trabajado en proyectos tecnológicos aplicando lenguajes como HTML5, CSS,
+                JavaScript y C# para construir interfaces intuitivas y
+                eficientes.
+                Me caracterizo por mi enfoque metódico, capacidad de adaptación y compromiso con la mejora continua.
+                Creo firmemente que la tecnología debe estar al servicio de las personas, y por ello busco siempre
+                integrar funcionalidad con una experiencia de usuario clara y accesible.
+            </p>
+            <p>Mi <small>frase favorita es:</small><i>"La esperanza es lo último que muere"</i> refleja mi actitud
+                perseverante ante los retos
+                y mi convicción de que cada problema tiene una solución si se aborda con creatividad y determinación</p>
+            <img alt="Foto de Perfil" src="Imagenes/ImagenPersonal.jpeg" width="300" />
+        </section>
+        <section id="proyectos">
+            <h2>Proyectos Tecnológicos</h2>
+            <div class="lista-proyectos">
+                <article class="proyecto">
+                    <h3>Sistema de Estadías</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Praesentium, veniam incidunt tempore
+                        rem iste quisquam.</p>
+                </article>
+                <article class="proyecto">
+                    <h3>Sistema de Veterinarías</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Praesentium, veniam incidunt tempore
+                        rem iste quisquam.</p>
+                </article>
+                <article class="proyecto">
+                    <h3>Sistema de Florerías</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Praesentium, veniam incidunt tempore
+                        rem iste quisquam.</p>
+                </article>
+            </div>
+        </section>
+        <section id="competencias">
+
+            <h2>Competencias profesionales</h2>
+            <h3>Tecnologías y Lenguajes</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>C#</li>
+            </ul>
+            <div>
+                <label>HTML</label>
+                <progress min="0" max="100" value="50"> 50% </progress>
+            </div>
+            <div>
+                <label>CSS</label>
+                <progress min="0" max="100" value="50"> 50% </progress>
+            </div>
+            <div>
+                <label>JavaScript</label>
+                <progress min="0" max="100" value="50"> 50% </progress>
+            </div>
+            <div>
+                <label>C#</label>
+                <progress min="0" max="100" value="50"> 50% </progress>
+            </div>
+        </section>
+        <section id="contacto">
+            <h2>Contáctame</h2>
+            <p>Si tienes alguna idea, propuesta o simplemente deseas conversar sobre desarrollo de software, estaré
+                encantado de escucharte.
+                Puedes contactarme a través de los siguientes medios:
+                Correo electrónico: [antonio.11.04@outlook.com]
+                Teléfono: [9983537667]
+                Ubicación: Cancún, Quintana Roo, México</p>
+            <form>
+                <div class="campos">
+                    <label>Nombre Completo:</label>
+                    <input type="text" name="nombre" value="" placeholder="Ingresa tu nombre" />
+                </div>
+                <div class="campos">
+                    <label>Teléfono:</label>
+                    <input type="text" name="telefono" value="" placeholder="Ingresa tu teléfono" />
+                </div>
+                <div class="campos">
+                    <button type="submit">Enviar</button>
+                </div>
+            </form>
         </section>
     </main>
     <footer>
